@@ -1,0 +1,26 @@
+{
+  "name": "moodle-mcp-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=@moodle-mcp/core && npm run build --workspace=@moodle-mcp/mcp-server && npm run build --workspace=@moodle-mcp/telegram-bot",
+    "typecheck": "npm run typecheck --workspaces",
+    "test": "vitest run",
+    "probe": "tsx scripts/moodle-probe.ts",
+    "auth:sso": "tsx scripts/moodle-sso-auth.ts",
+    "mcp": "npm run start --workspace=@moodle-mcp/mcp-server",
+    "mcp:dev": "tsx packages/mcp-server/src/index.ts",
+    "bot": "npm run start --workspace=@moodle-mcp/telegram-bot",
+    "bot:dev": "tsx packages/telegram-bot/src/index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.5"
+  }
+}

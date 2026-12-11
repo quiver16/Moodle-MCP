@@ -1,0 +1,20 @@
+{
+  "name": "@moodle-mcp/mcp-server",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "moodle-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "@moodle-mcp/core": "*",
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.2"
+  }
+}

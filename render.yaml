@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: saia-moodle-bot
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: MOODLE_BASE_URL
+        sync: false
+      - key: MOODLE_TOKEN
+        sync: false
+      - key: MOODLE_SERVICE
+        value: moodle_mobile_app
+      - key: TIMEZONE
+        value: America/Caracas
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_ALLOWED_USER_ID
+        sync: false
+      - key: LLM_PROVIDER
+        value: google
+      - key: LLM_MODEL
+        value: gemini-3.5-flash-lite
+      - key: GOOGLE_GENERATIVE_AI_API_KEY
+        sync: false
+      - key: REMINDER_CRON
+        value: "*/15 * * * *"
+      - key: DAILY_BRIEFING_CRON
+        value: "0 8 * * *"
+      - key: REMINDER_THRESHOLDS_HOURS
+        value: "72,24,3"

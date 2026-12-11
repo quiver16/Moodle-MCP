@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.local
+data/
+downloads/
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
+Thumbs.db
+npm-debug.log*
+pnpm-debug.log*
