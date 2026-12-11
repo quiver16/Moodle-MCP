@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: saia-moodle-bot
+    name: moodle-mcp-telegram-bot
     runtime: docker
     plan: free
     healthCheckPath: /health

@@ -252,7 +252,7 @@ async function main() {
   bot.command(['start', 'help', 'menu'], async (ctx) => {
     await ctx.reply(
       [
-        '👋 ¡Hola! Soy tu asistente conectado a SAIA2 Moodle.',
+        '👋 ¡Hola! Soy tu asistente conectado a Moodle.',
         'Elige una opción rápida o escríbeme en lenguaje natural (también puedes adjuntar PDFs/DOCX para subir a una tarea):',
       ].join('\n\n'),
       { reply_markup: buildMainMenuKeyboard() }
